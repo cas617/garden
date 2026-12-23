@@ -1,0 +1,18 @@
+{
+  "name": "Chronos Plot",
+  "short_name": "Chronos Plot",
+  "description": "A cozy 5x5 HD-2D slow-paced pixel diorama idle farm.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#24140C",
+  "theme_color": "#3B2417",
+  "icons": [
+    {
+      "src": "./assets/ca-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
