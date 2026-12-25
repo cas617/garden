@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "catalogHash": "cp9k_9752_1eea706e",
+  "totalCount": 9752,
+  "baseCount": 24,
+  "families": [
+    "flower",
+    "leafy",
+    "exotic",
+    "pod",
+    "berry",
+    "vine",
+    "root",
+    "grain",
+    "melon",
+    "mushroom"
+  ],
+  "rarities": [
+    "common",
+    "uncommon",
+    "rare",
+    "epic",
+    "mythic"
+  ],
+  "familyCounts": {
+    "flower": 3402,
+    "leafy": 1941,
+    "exotic": 1035,
+    "pod": 824,
+    "berry": 800,
+    "vine": 573,
+    "root": 447,
+    "grain": 411,
+    "melon": 222,
+    "mushroom": 97
+  },
+  "rarityCounts": {
+    "common": 2574,
+    "uncommon": 2988,
+    "rare": 2240,
+    "epic": 1363,
+    "mythic": 587
+  },
+  "starterUnlockedIds": [
+    "wheat",
+    "rice",
+    "radish",
+    "turnip"
+  ],
+  "missingAssets": 0,
+  "generatedAt": "2026-12-25T10:34:44.615Z"
+}
