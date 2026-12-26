@@ -24,14 +24,17 @@
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <style>
-      :root {
-        --tex-walnut: url("./assets/textures/walnut-wood.jpg");
-        --tex-parchment: url("./assets/textures/parchment.jpg");
-      }
-    </style>
-    <script type="module" crossorigin src="./assets/index-Bz8jtuSu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DBny_cF6.css">
+    <script>
+      (function () {
+        var r = document.documentElement.style;
+        var w = new URL("./assets/textures/walnut-wood.jpg", document.baseURI).href;
+        var p = new URL("./assets/textures/parchment.jpg", document.baseURI).href;
+        r.setProperty("--tex-walnut", 'url("' + w + '")');
+        r.setProperty("--tex-parchment", 'url("' + p + '")');
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-B83JtkEc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BJGCQJQB.css">
   </head>
   <body>
     <div id="root"></div>
