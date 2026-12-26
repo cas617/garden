@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "catalogHash": "cp9k_9752_1eea706e",
-  "totalCount": 9752,
+  "catalogHash": "cp_26136_0aa18e60",
+  "totalCount": 26136,
   "baseCount": 24,
   "families": [
     "flower",
@@ -23,23 +23,23 @@
     "mythic"
   ],
   "familyCounts": {
-    "flower": 3402,
-    "leafy": 1941,
-    "exotic": 1035,
-    "pod": 824,
-    "berry": 800,
-    "vine": 573,
-    "root": 447,
-    "grain": 411,
-    "melon": 222,
+    "flower": 11990,
+    "leafy": 4424,
+    "exotic": 2070,
+    "pod": 1335,
+    "berry": 2333,
+    "vine": 2086,
+    "root": 631,
+    "grain": 870,
+    "melon": 300,
     "mushroom": 97
   },
   "rarityCounts": {
-    "common": 2574,
-    "uncommon": 2988,
-    "rare": 2240,
-    "epic": 1363,
-    "mythic": 587
+    "common": 6748,
+    "uncommon": 7951,
+    "rare": 6238,
+    "epic": 3676,
+    "mythic": 1523
   },
   "starterUnlockedIds": [
     "wheat",
@@ -48,5 +48,5 @@
     "turnip"
   ],
   "missingAssets": 0,
-  "generatedAt": "2026-12-25T10:34:44.615Z"
+  "generatedAt": "2026-12-26T09:16:20.632Z"
 }
