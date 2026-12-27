@@ -1,0 +1,468 @@
+{
+  "exhibitionTiers": {
+    "novice": {
+      "tier": "novice",
+      "nameZh": "初階庭院展",
+      "unlockLevel": 4,
+      "minTrophyScore": 0,
+      "entryFee": 600,
+      "durationMs": 43200000,
+      "minEntries": 1,
+      "maxEntries": 2,
+      "thresholds": {
+        "bronze": 100,
+        "silver": 160,
+        "gold": 230
+      },
+      "payouts": {
+        "bronze": 900,
+        "silver": 1500,
+        "gold": 2400
+      },
+      "goldBonusPack": "flower_pack",
+      "goldBonusRareCount": 0,
+      "goldMinRarity": null,
+      "descriptionZh": "適合入門試身手的社區花展，提交 1～2 盆應賽。"
+    },
+    "salon": {
+      "tier": "salon",
+      "nameZh": "進階沙龍展",
+      "unlockLevel": 6,
+      "minTrophyScore": 4,
+      "entryFee": 2400,
+      "durationMs": 86400000,
+      "minEntries": 2,
+      "maxEntries": 3,
+      "thresholds": {
+        "bronze": 240,
+        "silver": 340,
+        "gold": 460
+      },
+      "payouts": {
+        "bronze": 3800,
+        "silver": 6000,
+        "gold": 9200
+      },
+      "goldBonusPack": "exotic_pack",
+      "goldBonusRareCount": 1,
+      "goldMinRarity": "rare",
+      "descriptionZh": "藏家匯聚的沙龍評鑑，金牌贈送未收錄珍稀以上種子。"
+    },
+    "master": {
+      "tier": "master",
+      "nameZh": "大師博物展",
+      "unlockLevel": 9,
+      "minTrophyScore": 14,
+      "entryFee": 8500,
+      "durationMs": 172800000,
+      "minEntries": 3,
+      "maxEntries": 3,
+      "thresholds": {
+        "bronze": 480,
+        "silver": 660,
+        "gold": 860
+      },
+      "payouts": {
+        "bronze": 13500,
+        "silver": 22000,
+        "gold": 34000
+      },
+      "goldBonusPack": "exotic_pack",
+      "goldBonusRareCount": 2,
+      "goldMinRarity": "epic",
+      "descriptionZh": "最高殿堂博物展，金牌贈送 2 株未收錄秘傳／神話種子！"
+    }
+  },
+  "bulkContractTiers": {
+    "standard": {
+      "tier": "standard",
+      "nameZh": "標準批發單",
+      "unlockLevel": 4,
+      "minReputation": 0,
+      "requiredCount": 3,
+      "durationMs": 43200000,
+      "deposit": 500,
+      "rewardPayout": 1300,
+      "reputationReward": 2,
+      "minRarity": "uncommon"
+    },
+    "collector": {
+      "tier": "collector",
+      "nameZh": "藏家訂製單",
+      "unlockLevel": 7,
+      "minReputation": 6,
+      "requiredCount": 5,
+      "durationMs": 86400000,
+      "deposit": 2200,
+      "rewardPayout": 5800,
+      "reputationReward": 5,
+      "minRarity": "rare"
+    },
+    "royal": {
+      "tier": "royal",
+      "nameZh": "皇室慶典單",
+      "unlockLevel": 10,
+      "minReputation": 20,
+      "requiredCount": 7,
+      "durationMs": 172800000,
+      "deposit": 7500,
+      "rewardPayout": 20000,
+      "reputationReward": 12,
+      "minRarity": "epic"
+    }
+  },
+  "boutiquePlanterRecipes": [
+    {
+      "planterId": "marble_basin",
+      "nameZh": "白玉大理石盆",
+      "minTrophyScore": 3,
+      "coinCost": 650,
+      "essenceCost": 25,
+      "exhibitionBonus": 30,
+      "descriptionZh": "獎盃積分 ≥ 3 解鎖配方。花市售價 2.65×，花展 +30 分。"
+    },
+    {
+      "planterId": "blown_glass_cloche",
+      "nameZh": "手吹琉璃花罩",
+      "minTrophyScore": 10,
+      "coinCost": 1600,
+      "essenceCost": 70,
+      "exhibitionBonus": 50,
+      "descriptionZh": "獎盃積分 ≥ 10 解鎖配方。花市售價 3.10×，花展 +50 分。"
+    },
+    {
+      "planterId": "gilded_conservatory",
+      "nameZh": "金邊溫室展箱",
+      "minTrophyScore": 22,
+      "coinCost": 3800,
+      "essenceCost": 180,
+      "exhibitionBonus": 75,
+      "descriptionZh": "獎盃積分 ≥ 22 解鎖配方。花市售價 3.80×，花展 +75 分！"
+    }
+  ],
+  "automationMachines": {
+    "auto_mister": {
+      "id": "auto_mister",
+      "nameZh": "自動噴霧塔",
+      "descriptionZh": "濕度低於 30% 自動補滿（雨天不耗費），隨階級擴大覆蓋 3×3 → 5×5 → 全園。",
+      "unlockLevel": 5,
+      "minReputation": 0,
+      "minTrophyScore": 0,
+      "maxLevel": 3,
+      "upgradeCosts": {
+        "1": 2400,
+        "2": 4800,
+        "3": 9000
+      },
+      "upkeepPerAction": 8,
+      "intervalsMs": {
+        "1": 600000,
+        "2": 420000,
+        "3": 300000
+      },
+      "upkeepUnitLabel": "格次"
+    },
+    "auto_harvester": {
+      "id": "auto_harvester",
+      "nameZh": "自動收成機械臂",
+      "descriptionZh": "定期修枝採收成熟花床並收入倉庫（含掉落種子），間隔 10m → 5m → 2m。",
+      "unlockLevel": 6,
+      "minReputation": 4,
+      "minTrophyScore": 0,
+      "maxLevel": 3,
+      "upgradeCosts": {
+        "1": 3800,
+        "2": 7200,
+        "3": 13500
+      },
+      "upkeepPerAction": 12,
+      "intervalsMs": {
+        "1": 600000,
+        "2": 300000,
+        "3": 120000
+      },
+      "upkeepUnitLabel": "株次"
+    },
+    "auto_seeder": {
+      "id": "auto_seeder",
+      "nameZh": "自動播種機",
+      "descriptionZh": "替空花床補種，可指定科屬與稀有度上限，避免誤耗秘傳／神話種子。",
+      "unlockLevel": 8,
+      "minReputation": 10,
+      "minTrophyScore": 0,
+      "maxLevel": 2,
+      "upgradeCosts": {
+        "1": 6500,
+        "2": 12000,
+        "3": 12000
+      },
+      "upkeepPerAction": 15,
+      "intervalsMs": {
+        "1": 600000,
+        "2": 240000,
+        "3": 240000
+      },
+      "upkeepUnitLabel": "株次"
+    },
+    "auto_restocker": {
+      "id": "auto_restocker",
+      "nameZh": "自動裝盆上架機",
+      "descriptionZh": "自動收款已售出層架並補滿空貨架，會主動保留可滿足顧客委託的庫存。",
+      "unlockLevel": 9,
+      "minReputation": 16,
+      "minTrophyScore": 0,
+      "maxLevel": 2,
+      "upgradeCosts": {
+        "1": 9500,
+        "2": 18000,
+        "3": 18000
+      },
+      "upkeepPerAction": 20,
+      "intervalsMs": {
+        "1": 900000,
+        "2": 360000,
+        "3": 360000
+      },
+      "upkeepUnitLabel": "盆次"
+    },
+    "auto_patron": {
+      "id": "auto_patron",
+      "nameZh": "自動委託管家",
+      "descriptionZh": "自動完成一般顧客委託賺取小費（絕不動用或影響大宗合約）。",
+      "unlockLevel": 12,
+      "minReputation": 30,
+      "minTrophyScore": 12,
+      "maxLevel": 1,
+      "upgradeCosts": {
+        "1": 16000,
+        "2": 16000,
+        "3": 16000
+      },
+      "upkeepPerAction": 45,
+      "intervalsMs": {
+        "1": 1200000,
+        "2": 1200000,
+        "3": 1200000
+      },
+      "upkeepUnitLabel": "單次"
+    }
+  },
+  "biomeDomes": {
+    "fungi_exotic": {
+      "id": "fungi_exotic",
+      "nameZh": "菌菇與奇珍恆溫穹頂",
+      "unlockLevel": 6,
+      "minReputation": 0,
+      "minTrophyScore": 2,
+      "cost": 4800,
+      "growthMult": 1.6,
+      "preferredFamilies": [
+        "mushroom",
+        "exotic"
+      ],
+      "moistureMult": 2,
+      "mutationBonus": 0,
+      "doubleSeedBonus": false,
+      "tintHex": "#4E8BA8",
+      "descriptionZh": "菌菇／奇珍科成長 1.6×，自然鎖水 2×（90 分鐘），備戰沙龍／大師展。"
+    },
+    "mutation_amber": {
+      "id": "mutation_amber",
+      "nameZh": "琥珀催變異穹頂",
+      "unlockLevel": 9,
+      "minReputation": 14,
+      "minTrophyScore": 8,
+      "cost": 14500,
+      "growthMult": 0.85,
+      "preferredFamilies": null,
+      "moistureMult": 1,
+      "mutationBonus": 0.15,
+      "doubleSeedBonus": false,
+      "tintHex": "#C98D2A",
+      "descriptionZh": "全科黃金／巨型變異率 +15%，成長速度 0.85×，專刷變異盆栽。"
+    },
+    "breeding_grove": {
+      "id": "breeding_grove",
+      "nameZh": "翠影育種溫床穹頂",
+      "unlockLevel": 12,
+      "minReputation": 24,
+      "minTrophyScore": 16,
+      "cost": 28000,
+      "growthMult": 1.8,
+      "preferredFamilies": null,
+      "moistureMult": 1,
+      "mutationBonus": 0,
+      "doubleSeedBonus": true,
+      "tintHex": "#4D8A57",
+      "descriptionZh": "全物種成長 1.8×，採收額外掉種機率翻倍，強力支援精華供應鏈！"
+    }
+  },
+  "techNodes": [
+    {
+      "id": "cult_t1",
+      "track": "cultivation",
+      "tier": 1,
+      "nameZh": "品種馴化",
+      "descriptionZh": "全花床與穹頂成長速度 +8%。",
+      "coinCost": 1200,
+      "researchCost": 4,
+      "prereqId": null
+    },
+    {
+      "id": "cult_t2",
+      "track": "cultivation",
+      "tier": 2,
+      "nameZh": "金脈感應",
+      "descriptionZh": "全花床黃金／巨型變異率額外 +4%。",
+      "coinCost": 4500,
+      "researchCost": 12,
+      "prereqId": "cult_t1"
+    },
+    {
+      "id": "cult_t3",
+      "track": "cultivation",
+      "tier": 3,
+      "nameZh": "雙重綻放",
+      "descriptionZh": "全園採收時 15% 機率額外獲得 +2 植栽精華。",
+      "coinCost": 12000,
+      "researchCost": 25,
+      "prereqId": "cult_t2"
+    },
+    {
+      "id": "chal_t1",
+      "track": "challenge",
+      "tier": 1,
+      "nameZh": "合約展期 I",
+      "descriptionZh": "大宗合約時限 +10%。",
+      "coinCost": 1500,
+      "researchCost": 5,
+      "prereqId": null
+    },
+    {
+      "id": "chal_t2",
+      "track": "challenge",
+      "tier": 2,
+      "nameZh": "保證金優遇",
+      "descriptionZh": "承接大宗合約押金 -15%。",
+      "coinCost": 5200,
+      "researchCost": 14,
+      "prereqId": "chal_t1"
+    },
+    {
+      "id": "chal_t3",
+      "track": "challenge",
+      "tier": 3,
+      "nameZh": "評審青睞",
+      "descriptionZh": "花展最終評分 +8%，且合約時限累計 +20%。",
+      "coinCost": 14000,
+      "researchCost": 28,
+      "prereqId": "chal_t2"
+    },
+    {
+      "id": "auto_t1",
+      "track": "automation",
+      "tier": 1,
+      "nameZh": "節能幫浦",
+      "descriptionZh": "所有自動機台維護費 -12%。",
+      "coinCost": 2200,
+      "researchCost": 6,
+      "prereqId": null
+    },
+    {
+      "id": "auto_t2",
+      "track": "automation",
+      "tier": 2,
+      "nameZh": "潤滑校準",
+      "descriptionZh": "自動機台運作間隔 -20%。",
+      "coinCost": 6800,
+      "researchCost": 16,
+      "prereqId": "auto_t1"
+    },
+    {
+      "id": "auto_t3",
+      "track": "automation",
+      "tier": 3,
+      "nameZh": "精密調度",
+      "descriptionZh": "維護費累計 -28%，離線自動化上限 24h → 36h。",
+      "coinCost": 16500,
+      "researchCost": 32,
+      "prereqId": "auto_t2"
+    },
+    {
+      "id": "comm_t1",
+      "track": "commerce",
+      "tier": 1,
+      "nameZh": "職人包裝",
+      "descriptionZh": "花市與顧客委託盆栽售價 +8%。",
+      "coinCost": 1800,
+      "researchCost": 5,
+      "prereqId": null
+    },
+    {
+      "id": "comm_t2",
+      "track": "commerce",
+      "tier": 2,
+      "nameZh": "高率萃取",
+      "descriptionZh": "分解種子／分株所得植栽精華 +30%。",
+      "coinCost": 5800,
+      "researchCost": 15,
+      "prereqId": "comm_t1"
+    },
+    {
+      "id": "comm_t3",
+      "track": "commerce",
+      "tier": 3,
+      "nameZh": "精品折扣",
+      "descriptionZh": "精品花器合成金幣 -20%，花市售出速度 +20%。",
+      "coinCost": 15000,
+      "researchCost": 30,
+      "prereqId": "comm_t2"
+    }
+  ],
+  "researchMilestones": [
+    {
+      "target": 5,
+      "points": 4
+    },
+    {
+      "target": 10,
+      "points": 6
+    },
+    {
+      "target": 25,
+      "points": 10
+    },
+    {
+      "target": 50,
+      "points": 14
+    },
+    {
+      "target": 100,
+      "points": 20
+    },
+    {
+      "target": 180,
+      "points": 24
+    },
+    {
+      "target": 300,
+      "points": 30
+    },
+    {
+      "target": 450,
+      "points": 36
+    },
+    {
+      "target": 650,
+      "points": 42
+    },
+    {
+      "target": 900,
+      "points": 48
+    },
+    {
+      "target": 1200,
+      "points": 56
+    }
+  ]
+}

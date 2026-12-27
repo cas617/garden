@@ -1,0 +1,299 @@
+{
+  "planters": [
+    {
+      "id": "terracotta",
+      "nameZh": "素燒陶盆",
+      "nameEn": "Terracotta Pot",
+      "cost": 15,
+      "priceMultiplier": 1,
+      "saleSpeedMultiplier": 1,
+      "unlockLevel": 1,
+      "assetPath": "./assets/horticulture/planter-terracotta.webp",
+      "descriptionZh": "透氣古樸的暖赭陶盆，適合大多數日常園藝植栽。",
+      "rimColor": "#C56C44",
+      "bodyColor": "#A65331"
+    },
+    {
+      "id": "glazed_ceramic",
+      "nameZh": "彩釉瓷盆",
+      "nameEn": "Celadon Ceramic",
+      "cost": 45,
+      "priceMultiplier": 1.35,
+      "saleSpeedMultiplier": 1.08,
+      "unlockLevel": 1,
+      "assetPath": "./assets/horticulture/planter-glazed-ceramic.webp",
+      "descriptionZh": "温潤青釉開片瓷盆，讓盆栽售價提升 1.35×、售出更快。",
+      "rimColor": "#8DB4A5",
+      "bodyColor": "#5C897C"
+    },
+    {
+      "id": "wood_box",
+      "nameZh": "原木花箱",
+      "nameEn": "Walnut Planter Box",
+      "cost": 90,
+      "priceMultiplier": 1.55,
+      "saleSpeedMultiplier": 1.12,
+      "unlockLevel": 2,
+      "assetPath": "./assets/horticulture/planter-wood-box.webp",
+      "descriptionZh": "黃銅護角胡桃木花箱，質感厚實，售價提升 1.55×。",
+      "rimColor": "#C99A49",
+      "bodyColor": "#6B4229"
+    },
+    {
+      "id": "hanging_basket",
+      "nameZh": "懸吊藤籃",
+      "nameEn": "Woven Hanging Basket",
+      "cost": 150,
+      "priceMultiplier": 1.8,
+      "saleSpeedMultiplier": 1.18,
+      "unlockLevel": 3,
+      "assetPath": "./assets/horticulture/planter-hanging-basket.webp",
+      "descriptionZh": "手工麻繩編織藤籃，特別受陽台花友喜愛，售價提升 1.8×。",
+      "rimColor": "#D1AA73",
+      "bodyColor": "#9B7242"
+    },
+    {
+      "id": "glass_terrarium",
+      "nameZh": "玻璃生態瓶",
+      "nameEn": "Brass Terrarium",
+      "cost": 280,
+      "priceMultiplier": 2.3,
+      "saleSpeedMultiplier": 1.25,
+      "unlockLevel": 4,
+      "assetPath": "./assets/horticulture/planter-glass-terrarium.webp",
+      "descriptionZh": "精工黃銅框架玻璃罩，收藏級陳列容器，售價提升 2.3×！",
+      "rimColor": "#D6AD5C",
+      "bodyColor": "#8BB9BE",
+      "exhibitionBonus": 18
+    },
+    {
+      "id": "marble_basin",
+      "nameZh": "白玉大理石盆",
+      "nameEn": "Marble Basin",
+      "cost": 650,
+      "priceMultiplier": 2.65,
+      "saleSpeedMultiplier": 1.28,
+      "unlockLevel": 1,
+      "assetPath": "",
+      "descriptionZh": "工坊限量雕琢的白玉紋石盆，售價 2.65×，花展額外 +30 分。",
+      "rimColor": "#FAF6EE",
+      "bodyColor": "#E5DDD0",
+      "isBoutique": true,
+      "exhibitionBonus": 30
+    },
+    {
+      "id": "blown_glass_cloche",
+      "nameZh": "手吹琉璃花罩",
+      "nameEn": "Blown Glass Cloche",
+      "cost": 1600,
+      "priceMultiplier": 3.1,
+      "saleSpeedMultiplier": 1.35,
+      "unlockLevel": 1,
+      "assetPath": "",
+      "descriptionZh": "手工吹製的胡桃底座琉璃鐘罩，售價 3.1×，花展額外 +50 分。",
+      "rimColor": "#E3B44B",
+      "bodyColor": "#8FC2CA",
+      "isBoutique": true,
+      "exhibitionBonus": 50
+    },
+    {
+      "id": "gilded_conservatory",
+      "nameZh": "金邊溫室展箱",
+      "nameEn": "Gilded Conservatory",
+      "cost": 3800,
+      "priceMultiplier": 3.8,
+      "saleSpeedMultiplier": 1.45,
+      "unlockLevel": 1,
+      "assetPath": "",
+      "descriptionZh": "王室沙龍級鍍金玻璃展箱，售價 3.8×，花展額外 +75 分！",
+      "rimColor": "#F2C043",
+      "bodyColor": "#A9D5CE",
+      "isBoutique": true,
+      "exhibitionBonus": 75
+    }
+  ],
+  "substrates": [
+    {
+      "id": "peat_speed",
+      "nameZh": "催芽泥炭土",
+      "nameEn": "Chrono Peat",
+      "cost": 35,
+      "growthSpeedMultiplier": 1.5,
+      "valueMultiplier": 1,
+      "mutationBonus": 0,
+      "moistureDurationMs": 2700000,
+      "assetPath": "./assets/horticulture/substrate-peat.webp",
+      "descriptionZh": "提升該株母株成長與抽芽速度 1.5×。"
+    },
+    {
+      "id": "bloom_yield",
+      "nameZh": "開花營養液",
+      "nameEn": "Bloom Elixir",
+      "cost": 55,
+      "growthSpeedMultiplier": 1,
+      "valueMultiplier": 1.4,
+      "mutationBonus": 0.08,
+      "moistureDurationMs": 2700000,
+      "assetPath": "./assets/horticulture/substrate-bloom.webp",
+      "descriptionZh": "分株與整株售價提升 1.4×，並增加 +8% 黃金／巨型變異率。"
+    },
+    {
+      "id": "moss_moisture",
+      "nameZh": "保水苔蘚土",
+      "nameEn": "Sphagnum Moss",
+      "cost": 40,
+      "growthSpeedMultiplier": 1,
+      "valueMultiplier": 1,
+      "mutationBonus": 0,
+      "moistureDurationMs": 7200000,
+      "assetPath": "./assets/horticulture/substrate-moss.webp",
+      "descriptionZh": "長效鎖水，讓每次噴霧與雨天保濕延長至 120 分鐘。"
+    }
+  ],
+  "seedPacks": [
+    {
+      "id": "starter_mix",
+      "nameZh": "綜合苗圃袋",
+      "cost": 45,
+      "unlockLevel": 1,
+      "dropCount": 2,
+      "families": [
+        "flower",
+        "leafy",
+        "root",
+        "grain",
+        "berry",
+        "vine",
+        "pod",
+        "melon"
+      ],
+      "rarityWeights": {
+        "common": 56,
+        "uncommon": 30,
+        "rare": 11,
+        "epic": 2.5,
+        "mythic": 0.5
+      },
+      "tintHex": "#C7A670",
+      "descriptionZh": "隨機開出 2 株未收錄或熱門園藝種子，輕鬆入門。"
+    },
+    {
+      "id": "flower_pack",
+      "nameZh": "花原精選包",
+      "cost": 75,
+      "unlockLevel": 1,
+      "dropCount": 2,
+      "families": [
+        "flower"
+      ],
+      "rarityWeights": {
+        "common": 34,
+        "uncommon": 36,
+        "rare": 20,
+        "epic": 8,
+        "mythic": 2
+      },
+      "tintHex": "#D98A92",
+      "descriptionZh": "內含 2 株花卉科種子。"
+    },
+    {
+      "id": "leafy_pack",
+      "nameZh": "觀葉蕨類包",
+      "cost": 70,
+      "unlockLevel": 1,
+      "dropCount": 2,
+      "families": [
+        "leafy"
+      ],
+      "rarityWeights": {
+        "common": 36,
+        "uncommon": 36,
+        "rare": 20,
+        "epic": 6.5,
+        "mythic": 1.5
+      },
+      "tintHex": "#6CA06E",
+      "descriptionZh": "內含 2 株室內觀葉與香草種子。"
+    },
+    {
+      "id": "herb_berry_pack",
+      "nameZh": "漿果藤蔓包",
+      "cost": 95,
+      "unlockLevel": 2,
+      "dropCount": 2,
+      "families": [
+        "berry",
+        "vine"
+      ],
+      "rarityWeights": {
+        "common": 25,
+        "uncommon": 35,
+        "rare": 27,
+        "epic": 10,
+        "mythic": 3
+      },
+      "tintHex": "#9A699C",
+      "descriptionZh": "內含 2 株漿果或攀緣藤蔓種子。"
+    },
+    {
+      "id": "produce_pack",
+      "nameZh": "根莖瓜果包",
+      "cost": 80,
+      "unlockLevel": 1,
+      "dropCount": 2,
+      "families": [
+        "root",
+        "melon",
+        "pod",
+        "grain"
+      ],
+      "rarityWeights": {
+        "common": 32,
+        "uncommon": 38,
+        "rare": 21,
+        "epic": 7.5,
+        "mythic": 1.5
+      },
+      "tintHex": "#D19147",
+      "descriptionZh": "內含 2 株特色蔬果、豆莢與禾穀種子。"
+    },
+    {
+      "id": "mushroom_pack",
+      "nameZh": "秘境菌菇包",
+      "cost": 150,
+      "unlockLevel": 3,
+      "dropCount": 1,
+      "families": [
+        "mushroom"
+      ],
+      "rarityWeights": {
+        "common": 10,
+        "uncommon": 25,
+        "rare": 38,
+        "epic": 20,
+        "mythic": 7
+      },
+      "tintHex": "#B5885A",
+      "descriptionZh": "稀有的林間菌菇孢子袋，高機率開出珍稀品種。"
+    },
+    {
+      "id": "exotic_pack",
+      "nameZh": "奇珍異植包",
+      "cost": 195,
+      "unlockLevel": 3,
+      "dropCount": 2,
+      "families": [
+        "exotic"
+      ],
+      "rarityWeights": {
+        "common": 8,
+        "uncommon": 24,
+        "rare": 38,
+        "epic": 22,
+        "mythic": 8
+      },
+      "tintHex": "#4E8BA8",
+      "descriptionZh": "來自遠方溫室的珍奇物種袋，高機率出秘傳／神話！"
+    }
+  ]
+}
